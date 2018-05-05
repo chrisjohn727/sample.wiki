@@ -3,7 +3,7 @@
 * [[ Home ]]
 * [[ Install and Deploy Platform Application ]]
     * [[Before you begin |Install and Deploy Platform Application-Before you begin]]
-    * [[ Setup Prerequisites | Installation-Direct-Setup Prerequisites]]
+    * [[ Setup Prerequisites | Setup Prerequisites]]
     * [[ Enable IIS application request routing | Installation-Direct-Setup Prerequisites Enable IIS application request routing]]
 * [[ Download and install MS SQL Server]]
 
