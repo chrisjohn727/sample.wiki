@@ -7,5 +7,5 @@ The section Creating Applications provides a quick introduction of the platform 
 
 ## Quick Links  
 * [[ Install and Deploy Platform Application ]]
-* [ Before you begin]  (http://github.com/chrisjohn727/sample/wiki/Before-you-Begin)
+* [ Before you begin]  (http://github.com/chrisjohn727/sample/wiki/Before-you-Begin/)
 * [Setup prerequisites](http://paypal.github.io/PayPal-PHP-SDK/sample/)
