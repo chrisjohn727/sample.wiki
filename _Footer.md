@@ -1,1 +1,1 @@
-[[ Home ]] | [[ Installation ]] | 
+[[ Home ]] | [[ Install and Deploy Platform Application ]] | 
