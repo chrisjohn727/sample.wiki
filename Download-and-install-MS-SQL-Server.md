@@ -6,7 +6,7 @@ To download MS SQL Server
  
 2. Use default setting and click Next until you get to the “Server Configuration” page.
 
-At the Server configuration page, you can check startup type of SQL Server Browser to be Automatic.
+   At the Server configuration page, you can check startup type of SQL Server Browser to be Automatic.
 
 3. Click Next and at “Database Engine Configuration” step check “Mix Mode (SQL Server authentication and Windows authentication)”.
 
