@@ -27,5 +27,5 @@ The values shown in the image above are just the samples. It is not recommended 
 12. Click Finish after a successful configuration.
 13. Click Install.
 14. If everything is ok, you will see the message “Installation finished successfully”.
-
+![](https://github.com/chrisjohn727/sample/blob/master/install%20successfull.png)
 
