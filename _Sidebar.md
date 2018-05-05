@@ -13,10 +13,8 @@
     * [[ Configuring Poseidon.Module.Installer.config file | Configuring Poseidon.Module.Installer.config file]]
 
 
-**Deployment **
-* [[ Deployment]]
+* [[ Deployment ]]
+    * [[ Frontend | Frontend ]]
+    * [[ Getting access | Getting access ]]
 
-* [[Frontend ]] 
-* [[Getting access  ]]
-
-**Troubleshooting**
+* [[ Troubleshooting ]]
