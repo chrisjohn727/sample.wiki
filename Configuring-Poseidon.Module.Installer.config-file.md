@@ -11,7 +11,7 @@
 Here there is one more configuration – Service Bus Server Address. It should be the public IPv4 localhost address:
 
 > Tip: The Public IPv4 local host address refers to the IP address of your local machine. You can find out the IP address of your local system using CLI or https://whatismyipaddress.com site.
-
+![](https://github.com/chrisjohn727/sample/blob/master/Setup.png)
 6. Click Next and Review the entered configurations.
 7. Click Finish.
 8. Click Install.
