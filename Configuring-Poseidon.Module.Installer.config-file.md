@@ -2,7 +2,7 @@
 
 1. Open Poseidon.Module.Installer.exe.config in some text editor. Then change the value of key poseidon:defaultServerAddress to “http://localhost:8080”:
 (Refer the image below)
-
+![](https://github.com/chrisjohn727/sample/blob/master/Poseidon.png)
 3. Now open the Setup.exe again and navigate to “Application Selection” page. 
 
 4. Check “Components”, “Dashboards Client”, “Dashboards Instruments”, “Dashboards Service” and “External Library”. 
