@@ -22,9 +22,10 @@
 The values shown in the image above are just the samples. It is not recommended to use the “sa” user. Make sure you enter the correct DB server name and its credentials as installed in your local system.
 
 10. In the next step “Install Platform Website”, the database the fields should be same as provided in the previous two steps. You have to change only the Web site port number:
-
+![](https://github.com/chrisjohn727/sample/blob/master/Install%20Platform.png)
 11. Click Next and review the entered configurations.
 12. Click Finish after a successful configuration.
 13. Click Install.
 14. If everything is ok, you will see the message “Installation finished successfully”.
+
 
