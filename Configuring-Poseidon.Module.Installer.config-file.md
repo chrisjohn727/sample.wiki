@@ -3,3 +3,17 @@
 1. Open Poseidon.Module.Installer.exe.config in some text editor. Then change the value of key poseidon:defaultServerAddress to “http://localhost:8080”:
 (Refer the image below)
 
+3. Now open the Setup.exe again and navigate to “Application Selection” page. 
+
+4. Check “Components”, “Dashboards Client”, “Dashboards Instruments”, “Dashboards Service” and “External Library”. 
+5. Click Next until you get to “Edit Dashboards Service Configuration” page and fill in connection string to the created database as follows. 
+
+Here there is one more configuration – Service Bus Server Address. It should be the public IPv4 localhost address:
+
+> Tip: The Public IPv4 local host address refers to the IP address of your local machine. You can find out the IP address of your local system using CLI or https://whatismyipaddress.com site.
+
+6. Click Next and Review the entered configurations.
+7. Click Finish.
+8. Click Install.
+9. If everything is ok then you will see the message “Installation finished successfully”.
+
