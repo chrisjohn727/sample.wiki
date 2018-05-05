@@ -17,6 +17,5 @@
 
 * [[Frontend ]] 
 * [[Getting access  ]]
-]
 
 **Troubleshooting**
