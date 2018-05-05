@@ -2,4 +2,4 @@ Before you begin the installation process, the setup runs a prerequisites check 
 1. Locate the installation file folder in your system and select the Setup folder from the Drop folder to begin installation.
 1. Run Setup.exe 
 
-Once the installation process begins, the setup will check the status of prerequisites in your system.
+   Once the installation process begins, the setup will check the status of prerequisites in your system.
