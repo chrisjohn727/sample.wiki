@@ -10,4 +10,4 @@
 
 6. Click Next.
 1. On the next page “Install Kongsberg Module Installer”, enter the “http://localhost “ as Platform Base address and Application Server Base Address.
-Note- Make sure that you type same address “http://localhost” in both the fields as shown in the sample image below:
+> NOTE: Make sure that you type same address “http://localhost” in both the fields as shown in the sample image below:  
