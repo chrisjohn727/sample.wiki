@@ -6,6 +6,6 @@ Here you will find information, instructions and guidelines that will help you b
 The section Creating Applications provides a quick introduction of the platform architecture and it services and help you set up your development environment. You will find detailed guidelines for creating applications and widgets with samples and templates here.
 
 ## Quick Links  
-* [[ Going Live ]]
-* [ PayPal-PHP-SDK Home Page](http://paypal.github.io/PayPal-PHP-SDK/)  
-* [Sample Source Codes](http://paypal.github.io/PayPal-PHP-SDK/sample/)
+* [[ Install and Deploy Platform Application ]]
+* [ Before you begin](http://paypal.github.io/PayPal-PHP-SDK/)  
+* [Setup prerequisites](http://paypal.github.io/PayPal-PHP-SDK/sample/)
