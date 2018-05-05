@@ -1,5 +1,5 @@
 
-**Welcome to KONGSBERG kognifai developers.**
+**Welcome to KONGSBERG kognifai Application Framework.**
 
 Here you will find information, instructions and guidelines that will help you build high quality applications and solutions, bringing out the value of your business. The Application Framework provide powerful and flexible capabilities for reading, and presenting asset performance data between remote locations in a secure environment.
 
@@ -7,5 +7,5 @@ The section Creating Applications provides a quick introduction of the platform 
 
 ## Quick Links  
 * [[ Install and Deploy Platform Application ]]
-* [ Before you begin](http://paypal.github.io/PayPal-PHP-SDK/)  
+* [ Before you begin]  
 * [Setup prerequisites](http://paypal.github.io/PayPal-PHP-SDK/sample/)
