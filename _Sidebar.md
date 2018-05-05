@@ -8,12 +8,14 @@
 * [[ Download and install MS SQL Server]]
 
 
-**Installation and configuration **
+
+* [[ Installation and configuration ]]
 
 * [[ Configuring Poseidon.Module.Installer.config file ]]
 
 
 **Deployment **
+* [[ Deployment]]
 
 * [[Frontend ]] 
 * [[Getting access  ]]
