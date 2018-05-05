@@ -1,6 +1,6 @@
 
 ###  Installation and Configuration
-1. Error: During prerequisites check, the setup displays a message against particular component saying it is not installed or unavailable in the target system.
+### 1. Error: During prerequisites check, the setup displays a message against particular component saying it is not installed or unavailable in the target system.
 ![](https://github.com/chrisjohn727/sample/blob/master/troubl%234.png)
 
 Reason: Before you begin the installation process, the setup runs a prerequisites check in the target system to ensure that it meets all the requirements of the installation and configuration of Application Framework and GST Package. 
@@ -14,7 +14,7 @@ An example of failed pre-requisite checkup screen is shown below:
 As per the message displayed in against each missing Rule, you can re-install the component before running the installation process.
 ![](https://github.com/chrisjohn727/sample/blob/master/troubl%231_1.png)
 
-2. Error: “The database with the same name already exists in the system during installation.”
+### 2. Error: “The database with the same name already exists in the system during installation.”
   Reason: The Platform application requires a successful database connectivity with SQL Express Server. It also needs a database with the same name as entered in the Create Platform Database input screen. The database with the same name is created after installation gets completed.
 
  In case you have already run the query in SQL server to generate the DB with the same name or the system already has a DB with the required name, you will receive the message as displayed below:
@@ -26,7 +26,7 @@ Resolution: You can do any of these:
 1. The installation process will be resumed.
 > NOTE In case the database is overridden, you may lose your old settings like, favorites, dashboards etc.
         -Or-
-3. Go to the SQL server manager in the target system and delete the existing database.
+### 3. Go to the SQL server manager in the target system and delete the existing database.
 1. Refresh the SQL server manager.
 1. Resume the installation process.
 
@@ -40,7 +40,7 @@ Resolution:
 1. Make sure that you enter the correct user name and password for a successful database connectivity to proceed with the installation process.
 
 
-4.	Error: “ Install IIS failed “
+### 4.	Error: “ Install IIS failed “
 ![](https://github.com/chrisjohn727/sample/blob/master/troubl%234.png)
 
 Reason:  The IIS component is not installed properly in the target system or the Proxy server might not be enabled in the system.
