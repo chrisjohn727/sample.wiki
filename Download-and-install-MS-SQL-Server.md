@@ -11,3 +11,4 @@ To download MS SQL Server
 3. Click Next and at “Database Engine Configuration” step check “Mix Mode (SQL Server authentication and Windows authentication)”.
 
 1. Enter password and click Next until the end of installation process.
+![](https://github.com/chrisjohn727/sample/blob/master/DB_Engine.png)
