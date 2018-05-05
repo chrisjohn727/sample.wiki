@@ -12,3 +12,4 @@ To download MS SQL Server
 
 1. Enter password and click Next until the end of installation process.
 ![](https://github.com/chrisjohn727/sample/blob/master/DB_Engine.png)
+5.	Open “SQL Server Configuration Manager” and go to Protocols for SQLEXPRESS (default SQL instance created by the previous step). Make sure that Named Pipes and TCP/IP protocols are enabled:
