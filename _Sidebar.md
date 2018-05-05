@@ -10,8 +10,7 @@
 
 
 * [[ Installation and configuration ]]
-
-* [[ Configuring Poseidon.Module.Installer.config file ]]
+    * [[ Configuring Poseidon.Module.Installer.config file | Configuring Poseidon.Module.Installer.config file]]
 
 
 **Deployment **
