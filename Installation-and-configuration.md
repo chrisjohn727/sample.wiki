@@ -17,7 +17,7 @@
 1. The Next step is “Create Platform Database” where you need to enter database connection details:
   
 > NOTE: Make sure that it should correspond to the installed instance of the SQL Server with user name and password. The database name will be created according to the name filled in DB Name in the textbox:
-
+![](https://github.com/chrisjohn727/sample/blob/master/Create%20Platform%20DB.png)
 The values shown in the image above are just the samples. It is not recommended to use the “sa” user. Make sure you enter the correct DB server name and its credentials as installed in your local system.
 
 10. In the next step “Install Platform Website”, the database the fields should be same as provided in the previous two steps. You have to change only the Web site port number:
