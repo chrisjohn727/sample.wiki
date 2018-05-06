@@ -7,5 +7,5 @@ The section Creating Applications provides a quick introduction of the platform 
 
 ## Quick Links  
 * [[ Install and Deploy Platform Application ]]
-* [[Before you begin]]
+* [[Download and install MS SQL Server]]
 * [[Setup prerequisites]]
