@@ -1,1 +1,1 @@
-[[ Home ]] | [[ Install and Deploy Platform Application ]] | 
+[[ Home ]] | [[ Install and Deploy Platform Application ]] | [[ Download and install MS SQL Server]]| [[ Download and install MS SQL Server]]| [[ Deployment]]| [[ Troubleshooting]]
