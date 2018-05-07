@@ -2,6 +2,7 @@ To download MS SQL Server
 1. Select “New SQL Server stand-alone installation” from SQL Server Installation Center.
 
 > NOTE: The supported version for SQL server is 2008 R2 and above. You can also download the latest version of SQL server here:  
+
  https://www.microsoft.com/en-us/sql-server/sql-server-downloads
  
 2. Use default setting and click Next until you get to the “Server Configuration” page.
