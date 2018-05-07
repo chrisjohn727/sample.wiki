@@ -11,6 +11,6 @@ To download MS SQL Server
 3. Click Next and at “Database Engine Configuration” step check “Mix Mode (SQL Server authentication and Windows authentication)”.
 
 1. Enter password and click Next until the end of installation process.
-![](https://github.com/chrisjohn727/sample/blob/master/DB_Engine.png)
+![](https://github.com/chrisjohn727/sample/blob/master/images/DB_Engine.png)
 5.	Open “SQL Server Configuration Manager” and go to Protocols for SQLEXPRESS (default SQL instance created by the previous step). Make sure that Named Pipes and TCP/IP protocols are enabled:
-![](https://github.com/chrisjohn727/sample/blob/master/protocols.png)
+![](https://github.com/chrisjohn727/sample/blob/master/images/protocols.png)
