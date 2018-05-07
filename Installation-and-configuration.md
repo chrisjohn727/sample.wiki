@@ -8,12 +8,13 @@
 
 ![](https://github.com/chrisjohn727/sample/blob/master/protocols.png)
 
-6. Click Next.
+3. Click Next.
 1. On the next page “Install Kongsberg Module Installer”, enter the “http://localhost “ as Platform Base address and Application Server Base Address.
 > NOTE: Make sure that you type same address “http://localhost” in both the fields as shown in the sample image below: 
  
 ![](https://github.com/chrisjohn727/sample/blob/master/Platform%20DB.png)
-8. Click Next.
+5. Click Next.
+
 1. The Next step is “Create Platform Database” where you need to enter database connection details:
   
 > NOTE: Make sure that it should correspond to the installed instance of the SQL Server with user name and password. The database name will be created according to the name filled in DB Name in the textbox:
@@ -21,11 +22,11 @@
 ![](https://github.com/chrisjohn727/sample/blob/master/Create%20Platform%20DB.png)
 The values shown in the image above are just the samples. It is not recommended to use the “sa” user. Make sure you enter the correct DB server name and its credentials as installed in your local system.
 
-10. In the next step “Install Platform Website”, the database the fields should be same as provided in the previous two steps. You have to change only the Web site port number:
+7. In the next step “Install Platform Website”, the database the fields should be same as provided in the previous two steps. You have to change only the Web site port number:
 ![](https://github.com/chrisjohn727/sample/blob/master/Install%20Platform.png)
-11. Click Next and review the entered configurations.
-12. Click Finish after a successful configuration.
-13. Click Install.
-14. If everything is ok, you will see the message “Installation finished successfully”.
+8. Click Next and review the entered configurations.
+1. Click Finish after a successful configuration.
+1. Click **Install**.
+1. If everything is ok, you will see the message “Installation finished successfully”.
 ![](https://github.com/chrisjohn727/sample/blob/master/install%20successfull.png)
 
