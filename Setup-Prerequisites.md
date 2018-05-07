@@ -3,7 +3,7 @@ You can see what is missing from the necessary prerequisites under Check setup p
 
 You can manually install the components required for the setup based on the information displayed During Check Setup Prerequisites.
 The steps to install the missing component are given below:
-![](https://github.com/chrisjohn727/sample/blob/master/images/Check%20setup%20prerequisites.png)
+![](https://github.com/chrisjohn727/sample/blob/master/Check%20setup%20prerequisites.png)
 
 You can manually install the components required for the setup based on the information displayed During Check Setup Prerequisites.
  The steps to install the missing component are given below:
