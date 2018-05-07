@@ -13,7 +13,7 @@
 > NOTE: Make sure that you type same address “http://localhost” in both the fields as shown in the sample image below: 
  
 ![](https://github.com/chrisjohn727/sample/blob/master/Platform%20DB.png)
-5. Click Next.
+5. Click **Next**.
 
 1. The Next step is “Create Platform Database” where you need to enter database connection details:
   
