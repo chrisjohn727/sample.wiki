@@ -1,4 +1,3 @@
-### Application settings
 
 The application settings framework service allows reading and storing application-specific settings based on application key (id), setting name and a JSON data object. For example, the root framework application uses application settings service to read and store portal menu structure changes performed through the Menu Editor component.
 This article provides an overview of the Application settings service operations with short examples of how they are used.
