@@ -14,4 +14,40 @@ It has these attributes:
 </selector-data-context>
 ```
 The selector example above will generate this UI:
+![](https://github.com/chrisjohn727/sample/blob/master/images/HKLD_AVG.png)
 
+Usage and Examples
+
+SiteCom Discovery Viewer example workflow:
+
+* A specific SiteComDataContextService
+* On application startup root level context (well's) are retrieved from SiteComDataContext service and pushed to the Platform DataContextService. The items will have their source specified as the SiteComDataContextService. When drilling down these items the DataContextService will ask the source of to get children and push it as children of the item.
+* For the SiteCom application have an organization of data contexts in a hierarchy like this: Well -> WellBore -> Log -> Curve (A well can have many wellbores, a wellbore many logs, a log many curves).
+Data context selection is done at the Well level for a display and curve level for widgets in that display. The selection of curve is then a child of selection of wellbore and should be invalidated if wellbore changes occurs. 
+Usage
+
+Example Controller
+```
+namespace PoseidonDemo {
+   class DataContextExampleController {
+       contextIdentity: string = 'demo-context-id';
+       constructor(
+           private dataContextService: Poseidon.IDataContextService
+       ) {
+           dataContextService.on("active", function (e: any)
+           {
+               alert(e.context + ' active item was changed to ' + e.item.identifier);
+           });
+       }
+   }
+   angular.module('PoseidonDemo')
+       .controller('DataContextExampleController', DataContextExampleController);
+}
+```
+
+Example html
+```
+<div>
+   <selector-data-context type="demo-context-id" max-depth="1" id="demo-context-id"></selector-data-context>
+</div>
+```
