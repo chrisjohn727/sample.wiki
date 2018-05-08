@@ -25,6 +25,8 @@
 
 * [[ Tools Menu ]]
     * [[ Application settings | Application settings]]
+    * [[ User Settings | User Settings]]
+
 
 
 * [[ Troubleshooting ]]
