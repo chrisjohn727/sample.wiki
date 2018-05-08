@@ -23,6 +23,7 @@ module Hello_Typescript_6 {
 }
 ```
 Add usage toolsMenuService to the controller:
+```
 module Hello_Typescript_6 {
    "use strict";
    export class Hello_Typescript_6Controller {
