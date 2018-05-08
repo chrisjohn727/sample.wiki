@@ -6,7 +6,7 @@
 * `Module Installer`
 * `Platform Website`
 
-![](https://github.com/chrisjohn727/sample/blob/master/images/App%20Selection.png)
+![](https://github.com/chrisjohn727/sample/blob/master/images/App%20selection.png)
 
 3. Click Next.
 1. On the next page “Install Kongsberg Module Installer”, enter the “http://localhost “ as Platform Base address and Application Server Base Address.
