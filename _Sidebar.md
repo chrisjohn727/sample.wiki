@@ -23,7 +23,7 @@
     * [[ Supported operations | Supported operations]]
     * [[ Module Definition Format | Module Definition Format]]
 
-
+* [[ Tools Menu ]]
 
 
 * [[ Troubleshooting ]]
