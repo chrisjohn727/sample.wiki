@@ -31,6 +31,7 @@ To set:
            return this.applicationSettings.set(this.ModuleID, 'ApplicationSettings', settingsCollection);
 ```
 Add support for application settings in the controller.
+
 ModuleId must be the applications GUID. This is found in e.g. application manifest file.
 Example controller:
 ```
