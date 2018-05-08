@@ -28,6 +28,11 @@
     * [[ User Settings | User Settings]]
 
 * [[ Data context framework service ]]
+    * [[ Data Context Items | Data Context Items]]
+    * [[ Data Context Service | Data Context Service]]
+    * [[ DataContextSelectorDirective | DataContextSelectorDirective]]
+
+
 
 * [[ Troubleshooting ]]
 
