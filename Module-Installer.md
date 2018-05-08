@@ -22,12 +22,14 @@ Sample usage
 Poseidon.Module.Installer uninstall b27d83b7-f5c8-4984-b38b-e470afd7168d 
 ```
 Query
+
 Returns a list of installed modules
 Sample usage
 ```
 Poseidon.Module.Installer query 
 ```
 Options
+
 The following options are available for all operations
 ```
 -u
