@@ -24,6 +24,7 @@
     * [[ Module Definition Format | Module Definition Format]]
 
 * [[ Tools Menu ]]
+    * [[ Application settings | Application settings]]
 
 
 * [[ Troubleshooting ]]
