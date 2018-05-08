@@ -18,8 +18,10 @@
     * [[ Getting access | Getting access ]]
 
 * [[ Services and usage of Application Framework ]]
-    * [[ Module Installer | Module Installer]]
+
+ * [[ Module Installer]]
     * [[ Supported operations | Supported operations]]
+    * [[ Module Definition Format | Module Definition Format]]
 
 
 
