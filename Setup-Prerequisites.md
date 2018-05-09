@@ -10,7 +10,18 @@ To install the missing components:
  
      >NOTE The IsntallIIS10.bat file is best suited to Windows10, however,  to access the  installation files for Windows 
      7 and Windows 8, Click here:  
-  -Or-
+ 
+Then go ahead by adding missing components/software manually to continue the installation process.
+4.	Click Next
+5.	Turn On/Of the features under Windows Features screen as per the installation requirements. 
+You can see the expanded list of Word Wide Web Services in the “Turn windows Features On or Off “ screen where you need to select the features to be turned on or off during installation. 
+
+
+Install the Application Request Router and URL rewrite l  ocated in drop/setup/Setups/IIS folder.
+
+
+The Following image shows the expanded list of .Net Network 4.7 advance services under Windows features screen.
+
 
 
 
