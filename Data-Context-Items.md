@@ -1,6 +1,7 @@
 Data context hierarchies are defined by data context items. The definitions of items extends definition of ITreeEntry, which facilitates an hierarchical structure of data context items. This interface is the base for other hierarchies in kognifai, like Navigation and property panel configuration nodes.
 
-```
+``` 
+    //typescript
     export interface IDataContextItem extends ITreeEntry {
        expanded: boolean;
        identifier: string;
