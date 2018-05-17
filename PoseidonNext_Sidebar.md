@@ -1,4 +1,4 @@
-**Installation and Deployment of Application Framework**
+**Poseidon Next**
 
 * [[ Home ]]
 * [[ Install and Deploy Platform Application ]]
