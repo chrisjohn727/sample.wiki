@@ -1,0 +1,21 @@
+**Installation and Deployment of Application Framework**
+
+* [[ Home ]]
+* [[ Install and Deploy Platform Application ]]
+    * [[Before you begin | Before you begin]]
+    * [[ Setup Prerequisites | Setup Prerequisites]]
+    * [[ Enable IIS application request routing | Enable IIS application request routing]]
+* [[ Download and install MS SQL Server]]
+
+
+
+* [[ Installation and configuration ]]
+    * [[ Configuring Poseidon.Module.Installer.config file | Configuring Poseidon.Module.Installer.config file]]
+
+
+* [[ Deployment ]]
+    * [[ Frontend | Frontend ]]
+    * [[ Getting access | Getting access ]]
+
+
+* [[ Troubleshooting ]]
