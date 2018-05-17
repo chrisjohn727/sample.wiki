@@ -1,1 +1,1 @@
-[[ Home ]] [[ Deployment]]| [[ Troubleshooting]]
+[[home]]
